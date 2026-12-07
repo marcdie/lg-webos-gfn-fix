@@ -1,0 +1,9 @@
+[Unit]
+Description=Renew LG TV Developer Mode session every 12 hours
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=12h
+
+[Install]
+WantedBy=timers.target

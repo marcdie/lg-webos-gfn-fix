@@ -1,0 +1,7 @@
+[Unit]
+Description=Renew LG TV Developer Mode session
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/webos-devmode/renew.sh
